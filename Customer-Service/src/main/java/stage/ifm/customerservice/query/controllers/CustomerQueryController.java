@@ -1,4 +1,4 @@
-package stage.ifm.customerservice.query.Controllers;
+package stage.ifm.customerservice.query.controllers;
 
 import org.axonframework.messaging.responsetypes.ResponseTypes;
 import org.axonframework.queryhandling.QueryGateway;
@@ -15,17 +15,18 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 @RestController
-@RequestMapping("/query/accounts")
-public class AccountQueryController {
+@RequestMapping("/query/customers")
+public class CustomerQueryController {
 
     private QueryGateway  queryGateway;
 
-    public AccountQueryController(QueryGateway queryGateway) {
+    public CustomerQueryController(QueryGateway queryGateway) {
         this.queryGateway = queryGateway;
     }
 
     @GetMapping("/all")
     public CompletableFuture<List<Customer>> getAllAccount(){
+        System.out.println("HERE");
         CompletableFuture<List<Customer>> response = queryGateway.query(
                 new GetAllCustomersQuery(),
                 ResponseTypes.multipleInstancesOf(Customer.class));
