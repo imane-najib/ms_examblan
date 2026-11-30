@@ -9,7 +9,7 @@ import stage.ifm.customerservice.commands.commands.AddCustomerCommand;
 import stage.ifm.customerservice.events.CustomerCreatedEvent;
 
 @Aggregate
-public class CustomerAgrregate {
+public class CustomerAggregate {
     @AggregateIdentifier
     private String customerId;
     private String nom;
@@ -17,10 +17,10 @@ public class CustomerAgrregate {
     private String email;
     private String telephone;
 
-    public CustomerAgrregate() {}
+    public CustomerAggregate() {}
 
     @CommandHandler
-    public CustomerAgrregate(AddCustomerCommand command){
+    public CustomerAggregate(AddCustomerCommand command){
         AggregateLifecycle.apply(new CustomerCreatedEvent(
                 command.getId(),
                 command.getNom(),
