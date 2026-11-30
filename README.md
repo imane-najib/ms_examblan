@@ -7,3 +7,7 @@
 ### Les evenements enregistrés
 <img width="1573" height="801" alt="image" src="https://github.com/user-attachments/assets/0451d1cf-31d4-48ac-a179-9124b4bbee67" />
 
+### Afficher tous les clients
+<img width="1524" height="673" alt="image" src="https://github.com/user-attachments/assets/17a03f5b-6f51-443d-b8c5-bff34b8c7181" />
+
+
