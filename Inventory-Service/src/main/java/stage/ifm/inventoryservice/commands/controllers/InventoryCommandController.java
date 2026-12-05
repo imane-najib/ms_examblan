@@ -3,7 +3,9 @@ package stage.ifm.inventoryservice.commands.controllers;
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.axonframework.eventsourcing.eventstore.EventStore;
 import org.springframework.web.bind.annotation.*;
+import stage.ifm.inventoryservice.commands.commands.AddCategoryCommand;
 import stage.ifm.inventoryservice.commands.commands.AddProductCommand;
+import stage.ifm.inventoryservice.commands.dtos.AddNewCategoryRequestDTO;
 import stage.ifm.inventoryservice.commands.dtos.AddNewProductRequestDTO;
 
 import java.util.UUID;
@@ -33,6 +35,16 @@ public class InventoryCommandController {
         return response;
     }
 
+    @PostMapping("/category/add")
+    public CompletableFuture<String> addNewCategory(@RequestBody AddNewCategoryRequestDTO requestDTO){
+        CompletableFuture<String> response = commandGateway.send(new AddCategoryCommand(
+                UUID.randomUUID().toString(),
+                requestDTO.nom(),
+                requestDTO.description()
+        ));
+        return response;
+    }
+
     @ExceptionHandler(Exception.class)
     public String exceptionHandler(Exception exception){
         return exception.getMessage();
@@ -42,5 +54,11 @@ public class InventoryCommandController {
     public Stream eventStore(@PathVariable String productId){
         return eventStore.readEvents(productId).asStream();
     }
+
+    @GetMapping("/events/{CategoryId}")
+    public Stream eventStoreC(@PathVariable String CategoryId){
+        return eventStore.readEvents(CategoryId).asStream();
+    }
+
 
 }
