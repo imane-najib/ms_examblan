@@ -2,12 +2,15 @@
 
 ## CUSTOMER-MICROSERVICE
 <img width="886" height="900" alt="image" src="https://github.com/user-attachments/assets/5c6d8009-59aa-4493-8711-899726fe0ea8" />
+
 ### Creer un commande ajouter Client
 <img width="1799" height="736" alt="image" src="https://github.com/user-attachments/assets/77b01832-3142-4553-be51-3068c1078bd1" />
+
 ### Les evenements enregistrés
-<img width="1573" height="801" alt="image" src="https://github.com/user-attachments/assets/0451d1cf-31d4-48ac-a179-9124b4bbee67" />
+<img width="1541" height="690" alt="image" src="https://github.com/user-attachments/assets/349c4028-39a8-44f2-842b-07a6f560d1d2" />
 
 ### Afficher tous les clients
-<img width="1524" height="673" alt="image" src="https://github.com/user-attachments/assets/17a03f5b-6f51-443d-b8c5-bff34b8c7181" />
+<img width="1718" height="730" alt="image" src="https://github.com/user-attachments/assets/4eaf2dda-8653-4e6e-9cb4-59570f0b5383" />
+
 
 
