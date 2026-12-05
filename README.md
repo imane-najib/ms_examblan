@@ -12,5 +12,15 @@
 ### Afficher tous les clients
 <img width="1718" height="730" alt="image" src="https://github.com/user-attachments/assets/4eaf2dda-8653-4e6e-9cb4-59570f0b5383" />
 
+## INVENTORY-MICROSERVICE
+
+### Creer un commande ajouter un produit
+<img width="1580" height="869" alt="image" src="https://github.com/user-attachments/assets/042e6bd6-0787-48ef-916c-3f702d416cf1" />
+
+### Les evenements enregistrés
+<img width="1866" height="796" alt="image" src="https://github.com/user-attachments/assets/26d9e6c4-83e2-4bff-9ecd-798133c0a69c" />
+
+
+
 
 
