@@ -20,6 +20,16 @@
 ### Les evenements enregistrés
 <img width="1866" height="796" alt="image" src="https://github.com/user-attachments/assets/26d9e6c4-83e2-4bff-9ecd-798133c0a69c" />
 
+### Creer un commande ajouter un category
+<img width="1816" height="819" alt="image" src="https://github.com/user-attachments/assets/da78d7e4-b68e-4966-80f3-3ede058bd482" />
+
+
+### Afficher tous les produits
+<img width="1768" height="744" alt="image" src="https://github.com/user-attachments/assets/a5716437-289d-4c76-9486-a6d9d35e634c" />
+
+### Afficher tous les categories
+<img width="1373" height="479" alt="image" src="https://github.com/user-attachments/assets/537ec164-c160-4492-bc9c-4b3ba377404f" />
+
 
 
 
