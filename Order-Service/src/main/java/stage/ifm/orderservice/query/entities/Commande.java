@@ -1,5 +1,6 @@
 package stage.ifm.orderservice.query.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
@@ -28,6 +29,7 @@ public class Commande {
     private StatusCommande statusCommande;
     private String clientId;
     @OneToMany(mappedBy = "commande")
+
     private List<LigneCommande> ligneCommandes;
 
     @Transient

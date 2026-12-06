@@ -33,6 +33,7 @@ public class OrderEventHandler {
     @EventHandler
     public void on(CommandeCreatedEvent event, EventMessage eventMessage) {
         log.info("================== Query Side CommandeCreatedEvent Received =========================");
+        System.out.println("Hello");
         Commande commande = Commande.builder()
                 .commandeId(event.getCommandeId())
                 .date(event.getDate())
@@ -43,15 +44,18 @@ public class OrderEventHandler {
                 .statusCommande(event.getStatusCommande())
                 .build();
          commandeRepository.save(commande);
+
+
          List<LigneCommande> ligneCommandes = new ArrayList<LigneCommande>();
 
         event.getLigneCommandeRequestDTO().forEach(ligneCommandeRequestDTO -> {
             LigneCommande LigneCommandebuild = LigneCommande.builder()
-                    .LigneCommandeId(ligneCommandeRequestDTO.id())
+                    .LigneCommandeId(ligneCommandeRequestDTO.LigneCommandeId())
                     .prixUnitaire(ligneCommandeRequestDTO.prixUnitaire())
                     .productId(ligneCommandeRequestDTO.productId())
                     .remise(ligneCommandeRequestDTO.remise())
                     .quantite(ligneCommandeRequestDTO.quantite())
+                    .commande(commande)
                     .build();
             ligneCommandes.add(LigneCommandebuild);
             ligneCommandeRepository.save(LigneCommandebuild);

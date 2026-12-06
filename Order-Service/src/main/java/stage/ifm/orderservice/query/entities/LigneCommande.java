@@ -1,5 +1,6 @@
 package stage.ifm.orderservice.query.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.ManyToOne;
@@ -22,6 +23,7 @@ public class LigneCommande {
     private Double remise;
     private String productId;
     @ManyToOne
+    @JsonIgnore
     private Commande commande;
     @Transient
     private Product product;

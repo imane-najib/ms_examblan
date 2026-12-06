@@ -9,7 +9,7 @@ import stage.ifm.orderservice.query.model.Customer;
 public interface CustomerRestClient {
 
 
-    @GetMapping("/query/customers/{id}")
+    @GetMapping("/query/customers/customers/{id}")
     Customer getClientById(@PathVariable("id") String id);
 
 

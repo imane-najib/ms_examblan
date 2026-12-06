@@ -6,6 +6,7 @@ import stage.ifm.inventoryservice.query.entities.Category;
 import stage.ifm.inventoryservice.query.entities.Product;
 import stage.ifm.inventoryservice.query.queries.GetAllCategoryQuery;
 import stage.ifm.inventoryservice.query.queries.GetAllProductQuery;
+import stage.ifm.inventoryservice.query.queries.GetProductQuery;
 import stage.ifm.inventoryservice.query.repositories.CategoryRepository;
 import stage.ifm.inventoryservice.query.repositories.ProductRepository;
 
@@ -32,5 +33,8 @@ public class InventoryQueryHandler {
     }
 
 
-
+    @QueryHandler
+    public Product on(GetProductQuery query){
+        return productRepository.findById(query.getId()).orElse(null);
+    }
 }
