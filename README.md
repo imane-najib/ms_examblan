@@ -30,6 +30,15 @@
 ### Afficher tous les categories
 <img width="1373" height="479" alt="image" src="https://github.com/user-attachments/assets/537ec164-c160-4492-bc9c-4b3ba377404f" />
 
+## ORDER-SERVICE 
+### Creer un commande ajouter une commande
+<img width="1823" height="712" alt="image" src="https://github.com/user-attachments/assets/e9cfda09-3fe1-4667-a215-99f89ffe41e8" />
+
+### Afficher tous les commandes avec les lignes de commande 
+<img width="1814" height="748" alt="image" src="https://github.com/user-attachments/assets/6e4e2f1e-80be-4e8a-835a-f574bcb22106" />
+
+
+
 
 
 
