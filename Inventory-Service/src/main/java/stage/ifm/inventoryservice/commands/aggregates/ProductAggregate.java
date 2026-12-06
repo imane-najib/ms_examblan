@@ -7,7 +7,7 @@ import org.axonframework.modelling.command.AggregateLifecycle;
 import org.axonframework.spring.stereotype.Aggregate;
 import stage.ifm.inventoryservice.commands.commands.AddProductCommand;
 import stage.ifm.inventoryservice.commands.enums.EtatP;
-import stage.ifm.inventoryservice.commands.events.ProductCreatedEvent;
+import stage.ifm.inventoryservice.events.ProductCreatedEvent;
 
 @Aggregate
 public class ProductAggregate {
@@ -23,6 +23,7 @@ public class ProductAggregate {
 
     @CommandHandler
     public ProductAggregate(AddProductCommand command){
+
         AggregateLifecycle.apply(new ProductCreatedEvent(
                 command.getProductId(),
                 command.getNom(),

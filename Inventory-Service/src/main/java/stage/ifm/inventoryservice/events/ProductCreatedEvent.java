@@ -1,4 +1,4 @@
-package stage.ifm.inventoryservice.commands.events;
+package stage.ifm.inventoryservice.events;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

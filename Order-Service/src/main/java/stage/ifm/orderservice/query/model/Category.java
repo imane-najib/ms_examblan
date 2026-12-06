@@ -1,13 +1,13 @@
-package stage.ifm.inventoryservice.commands.events;
+package stage.ifm.orderservice.query.model;
 
 import lombok.AllArgsConstructor;
-import lombok.Getter;
+import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Getter
 @AllArgsConstructor
 @NoArgsConstructor
-public class CategoryCreatedEvent {
+@Data
+public class Category {
     private String categoryId;
     private String nom;
     private String description;

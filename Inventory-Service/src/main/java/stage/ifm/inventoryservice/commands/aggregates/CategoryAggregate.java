@@ -6,9 +6,7 @@ import org.axonframework.modelling.command.AggregateIdentifier;
 import org.axonframework.modelling.command.AggregateLifecycle;
 import org.axonframework.spring.stereotype.Aggregate;
 import stage.ifm.inventoryservice.commands.commands.AddCategoryCommand;
-import stage.ifm.inventoryservice.commands.commands.AddProductCommand;
-import stage.ifm.inventoryservice.commands.events.CategoryCreatedEvent;
-import stage.ifm.inventoryservice.commands.events.ProductCreatedEvent;
+import stage.ifm.inventoryservice.events.CategoryCreatedEvent;
 
 @Aggregate
 public class CategoryAggregate {
